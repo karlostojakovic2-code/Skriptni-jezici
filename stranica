@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="hr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Moj digitalni tjedni planer</title>
+</head>
+
+<body>
+
+    <a name="vrh"></a>
+    <h1>Moj tjedni planer</h1>
+    <p>
+        <a href="#skola">Idi na školski raspored</a> |
+        <a href="#hobiji">Idi na hobije</a>
+    </p>
+
+    <h2 id="skola">Školski raspored</h2>
+
+    <table border="1" width="100%">
+        <tr>
+            <th>Sat</th>
+            <th>Ponedjeljak</th>
+            <th>Utorak</th>
+            <th>Srijeda</th>
+            <th>Četvrtak</th>
+            <th>Petak</th>
+        </tr>
+        <tr>
+            <td>8:00</td>
+            <td>
+                <a href="https://www.skole.hr" target="_blank">Skriptni jezici</a>
+            </td>
+            <td>Matematika</td>
+            <td>Hrvatski</td>
+            <td>Engleski</td>
+            <td rowspan="2">Tjelesni</td>
+        </tr>
+        <tr>
+            <td>8:50</td>
+            <td colspan="2">Programiranje</td>
+            <td>Fizika</td>
+            <td>
+                <a href="https://www.skole.hr" target="_blank">Matematika</a>
+            </td>
+        </tr>
+        <tr>
+            <td>9:40</td>
+            <td>Engleski</td>
+            <td>Hrvatski</td>
+            <td colspan="2">Projektni rad</td>
+            <td>Informatika</td>
+        </tr>
+    </table>
+
+    <h2 id="hobiji">hobiji i obaveze</h2>
+
+    <table border="1" width="50%">
+        <tr>
+            <th colspan="2">Aktivnosti</th>
+        </tr>
+        <tr>
+            <td>17:00</td>
+            <td>programiranje</td>
+        </tr>
+        <tr>
+            <td>19:00</td>
+            <td>trening</td>
+        </tr>
+        <tr>
+            <td>20:30</td>
+            <td>odmor</td>
+        </tr>
+    </table>
+
+    <p>
+        za izmjene u rasporedu kontaktirajte me!
+        <a href="mailto:ime.prezime@skole.hr">kontaktirajte me</a>
+    </p>
+
+    <p>
+        <a href="#vrh">povratak na vrh stranice</a>
+    </p>
+
+</body>
+
+</html>
